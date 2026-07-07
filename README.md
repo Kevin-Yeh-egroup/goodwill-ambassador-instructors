@@ -21,4 +21,4 @@
 
 ## Photo Boundary
 
-Photos are taken from public source pages and attributed in the page. Before formal recruitment promotion, print use, paid ads, or search-indexed publication, the organizer should confirm portrait and reuse permission with the lecturers and/or source owners.
+Ruby's portrait is organizer-provided. Vivi's portrait is taken from a public source page and attributed in the page. Before formal recruitment promotion, print use, paid ads, or search-indexed publication, the organizer should confirm portrait and reuse permission with the lecturers and/or source owners.

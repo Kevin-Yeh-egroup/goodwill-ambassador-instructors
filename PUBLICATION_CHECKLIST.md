@@ -8,6 +8,6 @@
 - [x] `meta robots` is set to `noindex,nofollow,noarchive`
 - [x] `robots.txt` disallows crawling
 - [x] `vercel.json` sends `X-Robots-Tag`
-- [ ] GitHub repository created and pushed
-- [ ] Vercel production deployment verified
+- [x] GitHub repository created and pushed
+- [x] Vercel production deployment verified
 - [x] Desktop and mobile browser verification completed
