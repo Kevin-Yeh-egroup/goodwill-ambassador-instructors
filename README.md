@@ -1,6 +1,6 @@
 # 親善大使培訓講師簡介
 
-國際扶輪 3490 地區扶青社親善大使培訓講師介紹頁。
+國際扶輪 3490 地區扶青社親善大使培訓講師介紹頁，讀者以培訓學員為主。
 
 ## Artifact
 
@@ -21,4 +21,4 @@
 
 ## Photo Boundary
 
-Ruby's portrait is organizer-provided. Vivi's portrait is taken from a public source page and attributed in the page. Before formal recruitment promotion, print use, paid ads, or search-indexed publication, the organizer should confirm portrait and reuse permission with the lecturers and/or source owners.
+Ruby's teaching photo is instructor-provided. Vivi's portrait is taken from a public source page and tracked in project metadata, but the student-facing page does not show research-source notes. Before formal recruitment promotion, print use, paid ads, or search-indexed publication, the organizer should confirm portrait and reuse permission with the lecturers and/or source owners.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Goodwill Ambassador Instructor Profiles"
-description: "Traditional Chinese public review page for Rotary District 3490 goodwill ambassador training instructor bios."
+description: "Traditional Chinese student-facing page for Rotary District 3490 goodwill ambassador training instructor bios."
 
 colors:
   primary: "#47263F"
@@ -70,7 +70,7 @@ components:
 
 ## Overview
 
-The page is a public review artifact for Taiwan Rotary and Rotaract readers who need a quick, source-backed instructor introduction. It should feel formal, trustworthy, and warm without becoming a marketing landing page. The first screen gives the real training context, then moves directly into the two instructor bios.
+The page is a student-facing introduction for Taiwan Rotary and Rotaract learners who need a quick, welcoming way to recognize the two instructors before training. It should feel formal, trustworthy, and warm without sounding like an internal research memo.
 
 ## Visual Direction
 
@@ -78,12 +78,12 @@ Use the existing goodwill ambassador recruitment poster as a real project visual
 
 ## Layout
 
-Mobile readers should see the program purpose, both instructor names, and the first profile without horizontal scrolling. Cards are used only for repeated instructor and program items. The page avoids nested cards, decorative blobs, and hard Chinese line breaks.
+Mobile readers should see the program purpose, both instructor names, and the first profile without horizontal scrolling. Cards are used only for instructor profiles. The page avoids nested cards, decorative blobs, and hard Chinese line breaks.
 
 ## Components
 
-Instructor cards combine photo, role, source-backed summary, course mapping, and evidence notes. Source links live at the bottom so the public page can be reviewed without exposing internal research notes.
+Instructor cards combine photo, role, student-facing summary, class focus, and teaching or professional experience. Research sources stay in project metadata instead of appearing as a reader-facing section.
 
 ## Verification
 
-Manual checks required before final delivery: desktop viewport, mobile viewport around 390px, source links, image rendering, no text overflow, noindex meta/header, and Vercel production route.
+Manual checks required before final delivery: desktop viewport, mobile viewport around 390px, image rendering, no text overflow, noindex meta/header, and Vercel production route.
